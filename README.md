@@ -487,6 +487,7 @@ Model Context Protocol servers, agents and AI tools for Hyperliquid. A server th
 - [CoinStats](https://coinstats.app) - Portfolio app that tracks Hyperliquid perp positions, orders and PnL with other accounts.
 - [TrueHold](https://www.truehold.xyz/track/hyperliquid) - Read-only tracker for Hyperliquid positions, PnL and funding from a wallet address.
 - [DeBank](https://debank.com/chain/hyper) - Multi-chain portfolio tracker with HyperEVM token and DeFi position support.
+- [HL Fee Journal](https://quixyl-eng.github.io/hl-journal/) - Client-side journal that splits Hyperliquid PnL into gross, fees and funding.
 
 ### Alerts
 
