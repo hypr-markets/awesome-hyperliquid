@@ -289,6 +289,7 @@ Run bots from an API wallet, which can trade but cannot withdraw, never from you
 - [Coinrule](https://coinrule.com/) - Rule-based no-code bot builder that lists Hyperliquid among supported venues.
 - [Veles](https://veles.finance/en/) - Automated bot platform listing Hyperliquid alongside major centralised exchanges.
 - [Finestel](https://finestel.com/venues/hyperliquid/) - Multi-account execution, TradingView and signal bots, and a trade copier for Hyperliquid.
+- [Vesper by SypherScore](https://sypherscore.com/entropy-trading-bot) - Non-custodial browser market-making bot for Entropy on Hyperliquid HIP-3 markets (ATMOS for ANTH/SNDK and Manual) with live CPM tracking.
 
 ## Copy Trading and Vaults
 
