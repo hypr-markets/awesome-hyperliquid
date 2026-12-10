@@ -638,6 +638,7 @@ Model Context Protocol servers, agents and AI tools for Hyperliquid. A server th
 - [hl-evm-core-playground](https://github.com/0xkaz/hl-evm-core-playground) - Runnable demo and web UI showing what L1Read precompiles and CoreWriter can and cannot do.
 - [hyperevm-oracle (HyperLend)](https://github.com/hyperlendx/hyperevm-oracle) - Contracts that expose HyperCore system oracle prices in a Chainlink-compatible format.
 - [hyperevm-circle-contracts](https://github.com/circlefin/hyperevm-circle-contracts) - Circle's HyperEVM contracts for native USDC and CCTP transfers into HyperCore.
+- [hyperevm-rpc-starter](https://github.com/AgenticLabs-Ltd/hyperevm-rpc-starter) - Open-source TypeScript viem and Foundry starter kit for HyperEVM Chain 999 RPC and chunked logs.
 
 ### Debugging Tools
 
@@ -829,6 +830,7 @@ Lending, liquid staking, DEXs, yield and stablecoins on HyperEVM and HyperCore. 
 - [GetBlock](https://getblock.io/nodes/hyperevm/) - Shared and dedicated HyperEVM nodes.
 - [Blockdaemon](https://docs.blockdaemon.com/docs/access-hyperliquid-rpc) - Institutional HyperEVM RPC access.
 - [PublicNode](https://hyperliquid.publicnode.com) - Free public HyperEVM RPC by Allnodes.
+- [JENSEN HyperEVM RPC](https://jensen.meme/rpc) - Dedicated HyperEVM (Chain 999) JSON-RPC with prepaid 1-tx USDC plans and big-block gas support.
 
 ### Node Peering
 
