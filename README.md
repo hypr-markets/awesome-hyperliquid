@@ -502,6 +502,7 @@ Model Context Protocol servers, agents and AI tools for Hyperliquid. A server th
 - [Hyperliquid for Raycast](https://www.raycast.com/Insuline/hyperliquid) - Raycast extension for perp prices, charts, wallet PnL and liquidation prices on macOS.
 - [HyperEVM Big Block Toggle](https://hyperevmblocktoggle.xyz) - Web UI to switch an address between HyperEVM small and big blocks for large deployments.
 - [HyperLens](https://hyperliquidguide.com/hyperlens) - Free read-only Chrome extension for cross-venue funding, position carry and alerts.
+- [hyperliquid-trading-tools](https://github.com/SpicySOB/hyperliquid-trading-tools) - Open-source Python CLIs that scan cross-venue perp funding and log Deribit implied vol.
 
 ## SDKs and Libraries
 
