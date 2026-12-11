@@ -128,6 +128,7 @@ Third-party front ends that place orders on Hyperliquid's order book. Most earn 
 - [Mozi](https://www.mozi.finance) - Dashboard for trading perps across several DEXs from one place.
 - [HyperDex](https://hyperdex.app) - Tokenized-asset marketplace with a perps aggregator across Hyperliquid and Lighter.
 - [Tradoor](https://tradoor0.xyz) - Perp aggregator interface for perps and outcome markets.
+- [Slay Predict](https://www.slay.money) - App and API for HIP-4 and Polymarket prediction markets, routing orders to the better fill.
 
 ### Open-Source Clients
 
