@@ -351,6 +351,7 @@ Model Context Protocol servers, agents and AI tools for Hyperliquid. A server th
 - [Bitquery Hyperliquid MCP](https://docs.bitquery.io/docs/mcp/hyperliquid/) - Hosted read-only MCP with 29 tools for markets, funding, liquidations, vaults and SQL.
 - [Hydromancer MCP](https://github.com/joshavenue/Hydromancer-MCP) - Read-only stdio MCP for the Hydromancer API: wallets, top traders, markets and liquidations.
 - [LiqFlow MCP](https://github.com/liqflow-llc/liqflow-mcp) - Hosted read-only MCP for liquidation levels, whale positions, trader cohorts and funding.
+- [RektCheck MCP](https://roastmytrade.com/mcp) - Hosted read-only Streamable HTTP MCP server (zero auth) for Hyperliquid wallet audits, Smart Money vs 7D bleeder leaderboards, multi-exchange perp fee comparisons, and weekly whale reports.
 - [Allium Hyperliquid tools](https://docs.allium.so/ai/mcp/tools-reference/hyperliquid) - Hosted MCP tools that proxy info API calls, fills and order books without per-IP limits.
 - [Chainstack MCP](https://chainstack.com/ship-faster-with-hyperliquid-mcp/) - Hosted MCP for Chainstack's Hyperliquid node methods and documentation, no local install.
 - [VOOI MCP](https://github.com/vooi-app/mcp) - Remote MCP to route perp orders and run funding arbitrage across Hyperliquid and other DEXs.
