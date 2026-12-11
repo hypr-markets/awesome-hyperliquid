@@ -365,6 +365,7 @@ Model Context Protocol servers, agents and AI tools for Hyperliquid. A server th
 - [paper-exchange](https://github.com/nirholas/paper-exchange) - Paper-trading MCP exchange for agents using live prices: perps, stops and liquidation, no wallet.
 - [Hyperliquid WhaleAlert MCP](https://github.com/kukapay/hyperliquid-whalealert-mcp) - Read-only MCP that lists positions over $1M notional, using a CoinGlass API key.
 - [Hyperliquid Guide MCP](https://hyperliquidguide.com/guides/trading/hyperliquid-mcp-server) - Read-only-by-default MCP server with capped, testnet-first order tools; sets the site's referral code.
+- [cryptofeed402](https://cryptofeed402.site) - Hosted keyless MCP for Hyperliquid funding, open interest and HIP-3 stock perps, paid per call.
 
 ### AI Agents and Frameworks
 
