@@ -147,6 +147,7 @@ Connect trading platforms and alerts that traders already use to a Hyperliquid a
 - [Altrady](https://www.altrady.com/exchanges/hyperliquid) - Multi-exchange terminal with TradingView webhook signals and bots.
 - [tradingview-alert-connector](https://github.com/junta/tradingview-alert-connector) - Self-hosted, noncustodial bridge from TradingView alerts to perp DEXs.
 - [HyperTrade](https://github.com/davassi/hypertrade) - Self-hosted server that turns TradingView alerts into orders, with auth and IP allowlist.
+- [Nyria](https://nyria.io/automate/tradingview-to-hyperliquid) - Turns TradingView, Discord and Telegram alerts into Hyperliquid perp orders, with free paper trading.
 
 ### Desktop and Pro Platforms
 
