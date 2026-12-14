@@ -574,7 +574,7 @@ Model Context Protocol servers, agents and AI tools for Hyperliquid. A server th
 
 ### Data APIs
 
-- [Hydromancer](https://docs.hydromancer.xyz/) - Non-rate-limited REST and WebSocket data, L2/L4 books, fills and node peering.
+- [Hydromancer WebSocket & Data API](https://hydromancer.xyz/data-streaming) - Non-rate-limited REST and WebSocket data, L2/L4 books, fills and node peering.
 - [Allium Hyperliquid API](https://docs.allium.so/api/developer/hyperliquid/overview) - Rate-limit-free info proxy plus fills, order history and per-minute asset context history.
 - [Dwellir](https://www.dwellir.com/docs/hyperliquid) - Hyperliquid gRPC streams, WebSocket, historical order books and HyperEVM RPC.
 - [QuickNode Hyperliquid](https://www.quicknode.com/docs/hyperliquid) - Hosted info API, HyperCore gRPC streams with L2/L4 books, datasets and HyperEVM RPC.
@@ -589,7 +589,7 @@ Model Context Protocol servers, agents and AI tools for Hyperliquid. A server th
 
 ### Historical Market Data
 
-- [Hydromancer Reservoir](https://docs.hydromancer.xyz/reservoir) - Free historical archive on requester-pays S3: fills, 1-second candles, books and snapshots.
+- [Hydromancer Reservoir](https://hydromancer.xyz/hyperliquid-historical-data) - Free historical archive on requester-pays S3: fills, 1-second candles, books and snapshots.
 - [0xArchive](https://www.0xarchive.io/) - Historical and live L2/L4 books, trades and funding via API, WebSocket and Parquet.
 - [Tardis.dev](https://docs.tardis.dev/historical-data-details/hyperliquid) - Tick-level historical trades and book data in the WebSocket format, with replay tools.
 - [CoinAPI Hyperliquid](https://www.coinapi.io/hyperliquid) - L4 book, trade, oracle and TWAP feeds over WebSocket plus S3 flat files.
@@ -838,7 +838,7 @@ Lending, liquid staking, DEXs, yield and stablecoins on HyperEVM and HyperCore. 
 - [Peering for infra providers](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/nodes/foundation-non-validating-node-for-infra-providers) - Official list of providers that offer peering to the Foundation non-validating node.
 - [Run a non-validating node with QuickNode peering](https://www.quicknode.com/guides/hyperliquid/run-non-validating-node-with-quicknode-peering) - Guide to syncing your own node through a paid peering service.
 - [DoubleZero for Hyperliquid](https://docs.doublezero.xyz/hyperliquid) - Low-latency fiber network option for peering Hyperliquid nodes.
-- [Hydromancer peering](https://hydromancer.xyz/docs/peering/overview) - Paid peer service for nodes, plus non-rate-limited data APIs.
+- [Hydromancer peering](https://hydromancer.xyz/hyperliquid-node-peering) - Paid peer service for nodes, plus non-rate-limited data APIs.
 
 ### Testnet Faucets
 
