@@ -877,6 +877,7 @@ Lending, liquid staking, DEXs, yield and stablecoins on HyperEVM and HyperCore. 
 - [Hyperliquid Annual Report (HRC)](https://research.4pillars.io/en/research/hyperliquid-annual-report-2026) - Annual report by the Hyperliquid Research Collective, GLC Research and Four Pillars.
 - [Hyperliquid S1 report: inside Hyperliquid's growth](https://glcresearch.beehiiv.com/p/hyperliquid-s1-report-inside-hyperliquid-s-growth) - GLC Research half-year report on volume, revenue, HLP and HyperEVM.
 - [OAK Research: S1 2025 activity report](https://oakresearch.io/en/reports/protocols/hyperliquid-hype-s1-2025-activity-report) - Data report on H1 2025 trading activity, revenue and HYPE token flows.
+- [Hyperliquid API latency by city](https://nocthost.com/exchange-latency) - Public REST round-trip measurements to Hyperliquid by city, with a downloadable CSV.
 
 ### Academic Papers
 
