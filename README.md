@@ -99,6 +99,7 @@ Third-party front ends that place orders on Hyperliquid's order book. Most earn 
 - [Sushi Perps](https://www.sushi.com/perps) - Sushi's perps page, executed on Hyperliquid order books.
 - [HypurrTrade](https://hypurrtrade.live) - Execution tools with order-book-based entries, profit ladders and trailing stops.
 - [Perpex](https://perpex.co) - Self-custodial web and mobile app with HIP-3 markets, wallet analysis and copy trading.
+- [Kurai](https://kurai.trade) - Browser trading terminal for Hyperliquid perps with a P&L journal. Your wallet signs.
 
 ### Mobile Apps
 
