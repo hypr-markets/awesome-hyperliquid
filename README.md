@@ -289,6 +289,7 @@ Run bots from an API wallet, which can trade but cannot withdraw, never from you
 - [Coinrule](https://coinrule.com/) - Rule-based no-code bot builder that lists Hyperliquid among supported venues.
 - [Veles](https://veles.finance/en/) - Automated bot platform listing Hyperliquid alongside major centralised exchanges.
 - [Finestel](https://finestel.com/venues/hyperliquid/) - Multi-account execution, TradingView and signal bots, and a trade copier for Hyperliquid.
+- [Xade](https://www.xade.xyz) - Non-custodial trading agents and automated bots for Hyperliquid and Lighter from your own wallet.
 
 ## Copy Trading and Vaults
 
@@ -311,6 +312,7 @@ Run bots from an API wallet, which can trade but cannot withdraw, never from you
 - [WakeTrades](https://waketrades.com/) - Subscription copy-trading service with a Telegram bot, API and MCP server.
 - [Hypertg](https://hypertg.com/copy-trading/) - Telegram bot that copies a wallet at fixed margin per trade and closes when it exits.
 - [Hypercopy](https://hypercopy.xyz/) - In-browser copy trader that runs on your own API wallet and stops when the tab closes.
+
 
 ### Open-Source Copy Bots
 
