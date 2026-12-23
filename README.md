@@ -513,6 +513,7 @@ Model Context Protocol servers, agents and AI tools for Hyperliquid. A server th
 - [hyperliquid-python-sdk](https://github.com/hyperliquid-dex/hyperliquid-python-sdk) - Official Python SDK for the info, exchange and WebSocket APIs, with signing examples.
 - [hyperliquid (CCXT)](https://github.com/ccxt/hyperliquid-python) - Standalone sync and async Python client generated from CCXT, with REST and WebSocket.
 - [oxarchive (Python)](https://github.com/0xArchiveIO/sdk-python) - Python client for the 0xArchive historical and live market-data API.
+- [bytx](https://github.com/byttrade-org/bytx) - Typed async Python SDK built on CCXT: one interface for Hyperliquid and major CEXs, orders sized in coins, paper trading.
 
 ### TypeScript and JavaScript
 
