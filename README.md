@@ -311,6 +311,7 @@ Run bots from an API wallet, which can trade but cannot withdraw, never from you
 - [WakeTrades](https://waketrades.com/) - Subscription copy-trading service with a Telegram bot, API and MCP server.
 - [Hypertg](https://hypertg.com/copy-trading/) - Telegram bot that copies a wallet at fixed margin per trade and closes when it exits.
 - [Hypercopy](https://hypercopy.xyz/) - In-browser copy trader that runs on your own API wallet and stops when the tab closes.
+- [DarkTrade](https://darktrade.ai/copy-trading) - Copies one open trade or a tracked whale's future trades on your own Hyperliquid account.
 
 ### Open-Source Copy Bots
 
