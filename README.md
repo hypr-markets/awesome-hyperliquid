@@ -454,6 +454,7 @@ Model Context Protocol servers, agents and AI tools for Hyperliquid. A server th
 - [HYPE Burn](https://www.hypeburn.fun) - Tracks HYPE supply, burns and Assistance Fund buybacks in real time.
 - [GeckoTerminal HyperEVM](https://www.geckoterminal.com/hyperevm/pools) - Prices, liquidity and volume for HyperEVM DEX pools.
 - [DEX Screener HyperEVM](https://dexscreener.com/hyperevm) - Token pair charts and new-pair feeds for HyperEVM DEXs.
+- [PnL Mesh](https://pnlmesh.com) - Scanner comparing Hyperliquid perps with 35 other exchanges by spread after fees and funding.
 
 ### Builder Codes and Revenue
 
