@@ -433,6 +433,7 @@ Model Context Protocol servers, agents and AI tools for Hyperliquid. A server th
 - [Datawallet Hyperliquid whale tracker](https://www.datawallet.com/hyperliquid-whale-tracker) - Live list of every $1M+ Hyperliquid position with bias by coin and liquidation levels.
 - [TraderSpy](https://traderspy.app) - Smart-money tracker for top traders on Hyperliquid alongside Binance, Bybit and OKX.
 - [Fera Terra](https://feraterra.app/whales) - Read-only wallet auditor and leaderboard ranking whales by net follower PnL after L2 slippage.
+- [PNL](https://pnl.social) - Open long and short positions of named traders, with an API and MCP server.
 
 ### Market Data
 
