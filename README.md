@@ -289,6 +289,7 @@ Run bots from an API wallet, which can trade but cannot withdraw, never from you
 - [Coinrule](https://coinrule.com/) - Rule-based no-code bot builder that lists Hyperliquid among supported venues.
 - [Veles](https://veles.finance/en/) - Automated bot platform listing Hyperliquid alongside major centralised exchanges.
 - [Finestel](https://finestel.com/venues/hyperliquid/) - Multi-account execution, TradingView and signal bots, and a trade copier for Hyperliquid.
+- [Archon](https://archon.quest) - Trades one tested portfolio in your own account, hosted or self-hosted.
 
 ## Copy Trading and Vaults
 
