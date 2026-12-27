@@ -433,7 +433,7 @@ Model Context Protocol servers, agents and AI tools for Hyperliquid. A server th
 - [Datawallet Hyperliquid whale tracker](https://www.datawallet.com/hyperliquid-whale-tracker) - Live list of every $1M+ Hyperliquid position with bias by coin and liquidation levels.
 - [TraderSpy](https://traderspy.app) - Smart-money tracker for top traders on Hyperliquid alongside Binance, Bybit and OKX.
 - [Fera Terra](https://feraterra.app/whales) - Read-only wallet auditor and leaderboard ranking whales by net follower PnL after L2 slippage.
-- [HyperTape](https://ivaneremeev00.github.io/hypertape/) - Read-only Hyperliquid smart-money radar, liquidation cluster alerts, custom wallet watchlists in Telegram, and MIT CLI.
+- [HyperTape](https://hypertape.tgharbor.fyi/) - Non-custodial Hyperliquid copy trading (hosted 2-click web app with Paper Mode + MIT self-hosted agent-key bot), live copyability-filtered smart-money leaderboard (60 Swing/Intraday wallets), free JSON feed, and Telegram whale alerts.
 
 ### Market Data
 
