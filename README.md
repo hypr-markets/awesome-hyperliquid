@@ -868,6 +868,7 @@ Lending, liquid staking, DEXs, yield and stablecoins on HyperEVM and HyperCore. 
 - [QuickNode Hyperliquid guides](https://www.quicknode.com/guides/tags/hyperliquid) - Tutorials on HyperCore data, L1-L4 order books, HIP-3/HIP-4 markets and node peering.
 - [Read HyperCore oracle prices from HyperEVM](https://www.quicknode.com/guides/hyperliquid/read-hypercore-oracle-prices-in-hyperevm) - QuickNode walkthrough of a contract that reads HyperCore prices via precompiles.
 - [Chainstack Hyperliquid API reference](https://docs.chainstack.com/reference/hyperliquid-getting-started) - Method-by-method reference for info, exchange and HyperEVM RPC calls with examples.
+- [Hyperliquid API JavaScript tutorial (Siebly)](https://siebly.io/sdk/hyperliquid/javascript/tutorial) - Node.js walkthrough of REST calls, API wallets, WebSocket streams and testnet orders.
 
 ### Research Reports
 
