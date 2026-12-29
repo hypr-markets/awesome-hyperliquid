@@ -246,6 +246,7 @@ Run bots from an API wallet, which can trade but cannot withdraw, never from you
 - [HyperLiquidAlgoBot](https://github.com/SimSimButDifferent/HyperLiquidAlgoBot) - Node.js indicator bot (Bollinger, RSI, ADX) with a backtester and risk manager.
 - [Markov Polo](https://github.com/JoaoSilvaIT/Markov-Polo) - Rust research and execution stack for perps using hidden Markov models.
 - [dio-domains](https://github.com/malciller/dio-domains) - OCaml 5 multicore trading engine with venue integrations for Kraken, Hyperliquid and Lighter.
+- [bittensor-delta-neutral-hedge](https://github.com/pjrpjr/bittensor-delta-neutral-hedge) - Zero-dependency Python toolkit for 1:1 TAO-PERP delta-neutral hedging on Hyperliquid.
 - [hyperliquid-trading-bot (Chainstack)](https://github.com/chainstacklabs/hyperliquid-trading-bot) - Extensible grid trading bot with testnet defaults, risk controls and learning examples.
 
 ### Market Making
