@@ -405,6 +405,7 @@ Model Context Protocol servers, agents and AI tools for Hyperliquid. A server th
 - [Wayfinder](https://wayfinder.ai) - Non-custodial AI agent that researches and trades perps, Polymarket and onchain assets.
 - [VelvetX](https://www.velvet.capital) - Social trading app with an AI copilot; leveraged perps are routed through Hyperliquid.
 - [Gambit](https://www.gambit.trading) - AI research desk that surfaces funding and open-interest trade ideas with evidence.
+- [Mira](https://mirafinance.xyz) - AI-first on-chain intelligence that identifies traders with repeatable edge and builds strategy portfolios in your own account.
 
 ## Analytics and Dashboards
 
