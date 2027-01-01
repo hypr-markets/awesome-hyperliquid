@@ -110,6 +110,7 @@ Third-party front ends that place orders on Hyperliquid's order book. Most earn 
 - [Infinex](https://infinex.xyz) - Passkey-wallet crypto app with perps and spot routed to Hyperliquid.
 - [Mass](https://mass.money) - Single app for perps, crypto, stocks and prediction markets.
 - [Tria](https://app.tria.so) - Self-custody wallet for trading, yield and card spending, with perps.
+- [Zifra](https://zifra.ai) - Self-custodial iPhone wallet with swaps, perps and prediction markets, in open TestFlight beta.
 
 ### Telegram Bots
 
